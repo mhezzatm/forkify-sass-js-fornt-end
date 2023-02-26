@@ -116,6 +116,10 @@ const controlAddRecipe = async function (newRecipe) {
   }
 };
 
+const welcomeMessage = () => {
+  console.log("Welcome bro... 🥱");
+};
+
 const init = () => {
   bookmarksView.addHandlerRender(controlBookmarks);
   recipeView.addHandlerRender(controlRecipes);
@@ -124,5 +128,6 @@ const init = () => {
   searchView.addHandlerSearch(controlSearchResults);
   paginationView.addHandlerClick(controlPagination);
   addRecipeView.addHandlerUpload(controlAddRecipe);
+  welcomeMessage();
 };
 init();
